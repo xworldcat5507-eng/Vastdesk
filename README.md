@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="docs/logo.png" alt="Vastdesk logo" width="128">
+  <img src="Vastdesk/docs/logo.png" alt="Vastdesk logo" width="128">
 </p>
 
 <p align="center">
-  <img src="docs/banner.png" alt="Vastdesk — an infinite desktop for Windows 11" width="100%">
+  <img src="Vastdesk/docs/banner.png" alt="Vastdesk — an infinite desktop for Windows 11" width="100%">
 </p>
 
 <h1 align="center">Vastdesk</h1>
