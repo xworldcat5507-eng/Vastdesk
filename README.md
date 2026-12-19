@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/banner.png" alt="Vastdesk — an infinite desktop for Windows 11" width="100%">
-</p>
-
 <h1 align="center">Vastdesk</h1>
 
 <p align="center">
